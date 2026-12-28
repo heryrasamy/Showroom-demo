@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html>
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Unity Web Player | Showroom_Demo_3d</title>
+    <title>SHOWROOM</title>
 
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css?v=2">
@@ -31,7 +31,7 @@
 
         <div id="unity-footer">
             <div id="unity-logo-title-footer"></div>
-            <div id="unity-fullscreen-button" title="Plein écran"></div>
+            <div id="unity-fullscreen-button"></div>
             <div id="unity-build-title">Showroom_Demo_3d</div>
         </div>
 
@@ -131,14 +131,14 @@
         }
 
         var buildUrl = "Build";
-        var loaderUrl = buildUrl + "/Build_Web.loader.js";
+        var loaderUrl = buildUrl + "/Build_WebGL_v0.2.0.loader.js";
 
         var config = {
             arguments: [],
 
-            dataUrl: buildUrl + "/Build_Web.data.unityweb",
-            frameworkUrl: buildUrl + "/Build_Web.framework.js.unityweb",
-            codeUrl: buildUrl + "/Build_Web.wasm.unityweb",
+            dataUrl: buildUrl + "/Build_WebGL_v0.2.0.data.unityweb",
+            frameworkUrl: buildUrl + "/Build_WebGL_v0.2.0.framework.js.unityweb",
+            codeUrl: buildUrl + "/Build_WebGL_v0.2.0.wasm.unityweb",
 
             streamingAssetsUrl: "StreamingAssets",
 
@@ -154,7 +154,7 @@
         };
 
         canvas.style.background =
-            "url('" + buildUrl + "/Build_Web.jpg') center / cover";
+            "url('" + buildUrl + "/Build_WebGL_v0.2.0.jpg') center / cover";
 
         loadingBar.style.display = "block";
 
